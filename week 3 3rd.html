@@ -1,0 +1,39 @@
+jsx
+import React from 'react';
+import Profile from './Profile';
+const App = () => {
+const user ={
+name: 'Jane Doe',
+email: 'jane.doe@example.com'
+};
+return (
+<div >
+<h1> parent component </h1>
+<Profile user = {user}/>
+<div>
+);
+};
+export default App;
+jsx
+import React from 'react';
+const profile = ({user}) => {
+return (
+<div className = "Profile-card">
+<h2>child component</h2>
+<p>Name:{user.name} </p>
+<p>Email:{user.email}</p>
+</div>
+);
+};
+export default Profile;
+jsx
+import React from 'react';
+import React DOM from 'react-dopm/client';
+import App from ",/App';
+import './index.Css;
+const root = React Dpm.createRoot(document.getElementById('root');
+root.render  (
+<React. StrictMode>
+<App/>
+</React.StrictMode>
+);
